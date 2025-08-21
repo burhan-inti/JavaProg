@@ -7,6 +7,9 @@ public class HelloWorld {
     // Prints "Hello, World" to the terminal window.
     public static void main(String[] args)
     {
-        System.out.println("Hello, World");
+        System.out.println("My Name is Md Burhan Uddin Juwel");
+        System.out.println("Course Name: Object Oriented Programming in Java");
+        System.out.println("Course Code:CSC200");
+        System.out.println("Lecterer Name:SATHISH SARMA");
     }
 }
